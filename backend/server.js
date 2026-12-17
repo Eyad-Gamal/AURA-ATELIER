@@ -6,7 +6,7 @@ initDatabase();
 
 const server = app.listen(env.PORT, () => {
   console.log(`\n==================================================================`);
-  console.log(`  AURA // ATELIER — CodeAlpha E-Commerce Store is LIVE`);
+  console.log(`  AURA // ATELIER — E-Commerce Store is LIVE`);
   console.log(`  Storefront & Admin UI : http://localhost:${env.PORT}`);
   console.log(`  REST API Base URL     : http://localhost:${env.PORT}/api/v1`);
   console.log(`  Environment           : ${env.NODE_ENV}`);
