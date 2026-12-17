@@ -1,7 +1,7 @@
-# AURA // ATELIER (`CodeAlpha_EcommerceStore`)
+# AURA // ATELIER
 ### Full-Stack E-Commerce Platform — Architectural Objects & Precision Commerce
 
-An enterprise-grade, security-hardened full-stack e-commerce platform built for **CodeAlpha Task 1**. Designed with a **Layered MVC Node.js + Express.js Backend**, a **9-Table Relational SQL Database with ACID Checkout Transactions**, and a **Neo-Editorial Luxury Glass & Bento Frontend**.
+An enterprise-grade, security-hardened full-stack e-commerce platform. Designed with a **Layered MVC Node.js + Express.js Backend**, a **9-Table Relational SQL Database with ACID Checkout Transactions**, and a **Neo-Editorial Luxury Glass & Bento Frontend**.
 
 ---
 
