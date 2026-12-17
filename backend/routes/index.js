@@ -11,7 +11,7 @@ const router = express.Router();
 router.get('/health', (_req, res) => {
   res.status(200).json({
     success: true,
-    service: 'CodeAlpha_EcommerceStore API v1',
+    service: 'AURA // ATELIER API v1',
     status: 'operational',
     timestamp: new Date().toISOString(),
   });
