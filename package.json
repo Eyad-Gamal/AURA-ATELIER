@@ -1,7 +1,7 @@
 {
-  "name": "codealpha-ecommerce-store",
+  "name": "aura-atelier",
   "version": "1.0.0",
-  "description": "CodeAlpha Task 1: Full-Stack E-Commerce Store (AURA // ATELIER) with Hardened Security, Atomic ACID Checkout, and Modern Neo-Editorial UI",
+  "description": "Full-Stack E-Commerce Store (AURA // ATELIER) with Hardened Security, Atomic ACID Checkout, and Modern Neo-Editorial UI",
   "main": "backend/server.js",
   "engines": {
     "node": ">=22.5.0"
