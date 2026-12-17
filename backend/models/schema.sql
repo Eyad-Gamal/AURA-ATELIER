@@ -1,5 +1,5 @@
 -- ============================================================================
--- CodeAlpha_EcommerceStore — Relational Database Schema (9 Normalized Tables)
+-- AURA // ATELIER — Relational Database Schema (9 Normalized Tables)
 -- Enforces Foreign Keys, Unique Constraints, and Domain Check Constraints
 -- ============================================================================
 
